@@ -1,0 +1,9 @@
+metrics:
+  configs:
+    - name: default
+      scrape_configs:
+        - job_name: 'dotnet_app'
+          static_configs:
+            - targets: ['host.docker.internal:12345']
+      remote_write:
+        - url: 'http://mimir:9009/api/v1/push'

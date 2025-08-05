@@ -1,0 +1,3 @@
+# Used to ignore decrypted secrets files in the repository.
+secrets.yaml
+.env
